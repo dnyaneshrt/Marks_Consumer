@@ -1,0 +1,29 @@
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema"
+           targetNamespace="http://ds.com/marks"
+           xmlns:tns="http://ds.com/marks"
+           elementFormDefault="qualified">
+
+    <xs:element name="MarksRequest">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="s1" type="xs:int"/>
+                <xs:element name="s2" type="xs:int"/>
+                <xs:element name="s3" type="xs:int"/>
+                <xs:element name="s4" type="xs:int"/>
+                <xs:element name="s5" type="xs:int"/>
+                <xs:element name="s6" type="xs:int"/>
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+
+    <xs:element name="MarksResponse">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="success"  type="xs:string"/>
+                <xs:element name="total" type="xs:int"/>
+                <xs:element name="percentage" type="xs:float"/>
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+
+</xs:schema>
